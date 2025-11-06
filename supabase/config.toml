@@ -1,0 +1,4 @@
+project_id = "mpxejundhtjrwqsjhpat"
+
+[functions.brevo-stats]
+verify_jwt = true
